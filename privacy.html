@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — ChatBrief</title>
+    <style>
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --border: #1e293b;
+        --accent: #14b8a6;
+        --indigo: #6366f1;
+        --text: #0f172a;
+        --muted: #475569;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        background: #f1f5f9;
+        color: var(--text);
+        line-height: 1.65;
+      }
+      .hero {
+        background: linear-gradient(135deg, #0b1120 0%, #111827 65%, #0f172a 100%);
+        color: #f8fafc;
+        padding: 36px 20px 44px;
+        border-bottom: 1px solid #1e293b;
+      }
+      .hero-inner {
+        max-width: 820px;
+        margin: 0 auto;
+      }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: #f8fafc;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 16px;
+        margin-bottom: 18px;
+      }
+      .logo {
+        width: 32px;
+        height: 32px;
+        border-radius: 8px;
+        background: linear-gradient(135deg, var(--accent), var(--indigo));
+        display: grid;
+        place-items: center;
+        font-weight: 800;
+        font-size: 12px;
+        color: #ffffff;
+      }
+      h1 {
+        margin: 0 0 6px;
+        font-size: 30px;
+        line-height: 1.2;
+      }
+      .subtitle {
+        margin: 0;
+        color: #94a3b8;
+        font-size: 14px;
+      }
+      main {
+        max-width: 820px;
+        margin: -22px auto 48px;
+        padding: 0 20px;
+      }
+      .card {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 14px;
+        padding: 32px 36px;
+        box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      }
+      .badge {
+        display: inline-block;
+        padding: 4px 10px;
+        border-radius: 999px;
+        background: #f0fdfa;
+        color: #0f766e;
+        border: 1px solid #99f6e4;
+        font-size: 12px;
+        font-weight: 700;
+        margin-bottom: 14px;
+      }
+      h2 {
+        margin: 26px 0 8px;
+        font-size: 19px;
+        color: #0f172a;
+      }
+      p, li {
+        color: #334155;
+        font-size: 15px;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      li {
+        margin-bottom: 6px;
+      }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.9em;
+        background: #f1f5f9;
+        padding: 2px 6px;
+        border-radius: 5px;
+        color: #0f172a;
+      }
+      .footer {
+        margin-top: 28px;
+        padding-top: 18px;
+        border-top: 1px solid #e2e8f0;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+      .footer a {
+        color: #0d9488;
+        text-decoration: none;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-inner">
+        <a class="brand" href="./index.html">
+          <span class="logo">CB</span>
+          <span>ChatBrief</span>
+        </a>
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">Effective Date: November 26, 2026 &middot; 100% Local-First Architecture</p>
+      </div>
+    </header>
+
+    <main>
+      <article class="card">
+        <span class="badge">Zero Cloud Uploads · Zero Tracking</span>
+        <p>
+          ChatBrief (&ldquo;the Extension&rdquo;) is built with a strict <strong>100% local-first</strong>
+          architecture. Your AI conversations belong exclusively to you.
+        </p>
+
+        <h2>1. Conversation Data Never Leaves Your Device</h2>
+        <ul>
+          <li>
+            ChatBrief reads conversation content from supported AI chat pages (ChatGPT, Claude,
+            Google Gemini, DeepSeek, and Perplexity) <strong>only when you explicitly open the Side Panel
+            and trigger an extraction or export</strong>.
+          </li>
+          <li>
+            All HTML parsing, Markdown formatting, Print/PDF rendering, and Microsoft Word
+            (<code>.docx</code>) file assembly happen <strong>100% locally inside Chrome</strong>.
+          </li>
+          <li>
+            We do <strong>not</strong> transmit, log, store, analyze, or sell your prompts, AI
+            responses, browsing history, or exported files to any external server.
+          </li>
+        </ul>
+
+        <h2>2. Local Browser Storage</h2>
+        <p>ChatBrief uses <code>chrome.storage.local</code> solely on your device to store:</p>
+        <ul>
+          <li>
+            Temporary print-preview payloads so the Print Studio tab can render your document
+            locally.
+          </li>
+          <li>
+            Your optional ChatBrief Pro license key, device instance ID, and last validation
+            timestamp.
+          </li>
+        </ul>
+
+        <h2>3. License Verification (Pro Users Only)</h2>
+        <ul>
+          <li>Free users make <strong>zero</strong> network requests from ChatBrief.</li>
+          <li>
+            If you purchase ChatBrief Pro and enter a license key, the Extension sends only your
+            license key and a generic device label (<code>ChatBrief Chrome Extension</code>) to the
+            <strong>Polar License Key API</strong>
+            (<code>https://api.polar.sh/v1/customer-portal/license-keys/*</code>) to activate,
+            validate (up to once every 24 hours), or deactivate your license.
+          </li>
+          <li>
+            Checkout and billing are processed directly by Polar (Merchant of Record). ChatBrief
+            never sees or stores your payment card details.
+          </li>
+        </ul>
+
+        <h2>4. Chrome Permissions Explained</h2>
+        <ul>
+          <li>
+            <code>activeTab</code> &amp; <code>scripting</code>: Used only to read the currently
+            active AI chat tab when you open ChatBrief.
+          </li>
+          <li>
+            <code>sidePanel</code>: Displays the ChatBrief exporter interface alongside your active
+            conversation.
+          </li>
+          <li>
+            <code>storage</code>: Saves your local Pro license state and temporary print preview
+            document.
+          </li>
+          <li>
+            Host permissions for supported AI platforms + <code>api.polar.sh</code>:
+            Restricts ChatBrief strictly to ChatGPT, Claude, Gemini, DeepSeek, Perplexity, and
+            license verification. ChatBrief does <strong>not</strong> request
+            <code>&lt;all_urls&gt;</code> access.
+          </li>
+        </ul>
+
+        <h2>5. Contact</h2>
+        <p>
+          For privacy questions or support, contact:
+          <a href="mailto:chatbrief1@gmail.com">chatbrief1@gmail.com</a>
+        </p>
+
+        <div class="footer">
+          <span>&copy; 2026 ChatBrief</span>
+          <a href="./index.html">&larr; Back to ChatBrief Home</a>
+        </div>
+      </article>
+    </main>
+  </body>
+</html>
